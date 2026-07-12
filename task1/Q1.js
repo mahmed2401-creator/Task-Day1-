@@ -1,0 +1,11 @@
+var num1=Number(prompt("enter the first number"))
+var num2=Number(prompt("enter the second number"))
+var sum=(num1+num2)
+var sub=(num1-num2)
+var division=(num1/num2)
+var mult=(num1*num2)
+
+document.write(`${num1}+${num2}=${sum}<br>`)
+document.write(`${num1}-${num2}=${sub}<br>`)
+document.write(`${num1}/${num2}=${division}<br>`)
+document.write(`${num1}*${num2}=${mult}<br>`)
